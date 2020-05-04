@@ -1,4 +1,4 @@
-### Summary of v1.0
+## Summary of v1.0
 **Added the following content:**
 - base stylesheet link and meta tags;
 - main;
